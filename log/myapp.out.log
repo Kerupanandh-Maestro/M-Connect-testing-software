@@ -1,0 +1,1986 @@
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+No record found for this device
+[INFO] Flashing firmware, please wait...
+[0;33mWarning:[0m Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.0.2
+Serial port /dev/ttyACM0:
+Connecting...
+[1A[2K[1A[2KConnected to ESP32-S3 on /dev/ttyACM0:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                98:a3:16:e3:02:80
+
+Uploading stub flasher...
+Running stub flasher...
+[1A[2K[1A[2KStub flasher running.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000effff...
+Compressed 19504 bytes to 12970...
+
+[KWriting at 0x00000000 [                              ]   0.0% 0/12970 bytes... 
+[KWriting at 0x00004c30 [==============================] 100.0% 12970/12970 bytes... 
+[1A[2K[1A[2KWrote 19504 bytes (12970 compressed) at 0x00000000 in 0.2 seconds (709.3 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+
+[KWriting at 0x00008000 [                              ]   0.0% 0/146 bytes... 
+[KWriting at 0x00008c00 [==============================] 100.0% 146/146 bytes... 
+[1A[2K[1A[2KWrote 3072 bytes (146 compressed) at 0x00008000 in 0.0 seconds (1032.3 kbit/s).
+Hash of data verified.
+Compressed 913712 bytes to 602277...
+
+[KWriting at 0x00010000 [                              ]   0.0% 0/602277 bytes... 
+[KWriting at 0x0001bf86 [                              ]   2.7% 16384/602277 bytes... 
+[KWriting at 0x00025e26 [>                             ]   5.4% 32768/602277 bytes... 
+[KWriting at 0x0002acb8 [=>                            ]   8.2% 49152/602277 bytes... 
+[KWriting at 0x00032709 [==>                           ]  10.9% 65536/602277 bytes... 
+[KWriting at 0x0004122c [===>                          ]  13.6% 81920/602277 bytes... 
+[KWriting at 0x00046be0 [===>                          ]  16.3% 98304/602277 bytes... 
+[KWriting at 0x0004c3ac [====>                         ]  19.0% 114688/602277 bytes... 
+[KWriting at 0x00051cbf [=====>                        ]  21.8% 131072/602277 bytes... 
+[KWriting at 0x00057517 [======>                       ]  24.5% 147456/602277 bytes... 
+[KWriting at 0x0005cdbe [=======>                      ]  27.2% 163840/602277 bytes... 
+[KWriting at 0x00061f03 [=======>                      ]  29.9% 180224/602277 bytes... 
+[KWriting at 0x00066f05 [========>                     ]  32.6% 196608/602277 bytes... 
+[KWriting at 0x0006beff [=========>                    ]  35.4% 212992/602277 bytes... 
+[KWriting at 0x00071055 [==========>                   ]  38.1% 229376/602277 bytes... 
+[KWriting at 0x000763d5 [===========>                  ]  40.8% 245760/602277 bytes... 
+[KWriting at 0x0007b64b [============>                 ]  43.5% 262144/602277 bytes... 
+[KWriting at 0x000806c2 [============>                 ]  46.2% 278528/602277 bytes... 
+[KWriting at 0x000856f3 [=============>                ]  49.0% 294912/602277 bytes... 
+[KWriting at 0x0008ab37 [==============>               ]  51.7% 311296/602277 bytes... 
+[KWriting at 0x0009058f [===============>              ]  54.4% 327680/602277 bytes... 
+[KWriting at 0x00095978 [================>             ]  57.1% 344064/602277 bytes... 
+[KWriting at 0x0009afa2 [================>             ]  59.8% 360448/602277 bytes... 
+[KWriting at 0x0009fe60 [=================>            ]  62.6% 376832/602277 bytes... 
+[KWriting at 0x000a4de3 [==================>           ]  65.3% 393216/602277 bytes... 
+[KWriting at 0x000a9f0a [===================>          ]  68.0% 409600/602277 bytes... 
+[KWriting at 0x000aefec [====================>         ]  70.7% 425984/602277 bytes... 
+[KWriting at 0x000b4346 [=====================>        ]  73.4% 442368/602277 bytes... 
+[KWriting at 0x000b9736 [=====================>        ]  76.2% 458752/602277 bytes... 
+[KWriting at 0x000bf423 [======================>       ]  78.9% 475136/602277 bytes... 
+[KWriting at 0x000c4b1e [=======================>      ]  81.6% 491520/602277 bytes... 
+[KWriting at 0x000ca97a [========================>     ]  84.3% 507904/602277 bytes... 
+[KWriting at 0x000d4214 [=========================>    ]  87.1% 524288/602277 bytes... 
+[KWriting at 0x000da8d9 [=========================>    ]  89.8% 540672/602277 bytes... 
+[KWriting at 0x000df83c [==========================>   ]  92.5% 557056/602277 bytes... 
+[KWriting at 0x000e5253 [===========================>  ]  95.2% 573440/602277 bytes... 
+[KWriting at 0x000ea95e [============================> ]  97.9% 589824/602277 bytes... 
+[KWriting at 0x000ef130 [==============================] 100.0% 602277/602277 bytes... 
+[1A[2K[1A[2KWrote 913712 bytes (602277 compressed) at 0x00010000 in 5.7 seconds (1279.2 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+
+[SUCCESS] Firmware flashed successfully ✅
+Discarded: ESP-ROM:esp32s3-20210327
+Discarded: Build:Mar 27 2021
+Discarded: rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Discarded: Saved PC:0x40378cfd
+Discarded: SPIWP:0xee
+Discarded: mode:DIO, clock div:1
+Discarded: load:0x3fce3818,len:0x109c
+Discarded: load:0x403c9700,len:0x4
+Discarded: load:0x403c9704,len:0xb50
+Discarded: load:0x403cc700,len:0x2fe4
+Discarded: entry 0x403c98ac
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+No record found for this device
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 14:37:11
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 14:37:11
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+No record found for this device
+[INFO] Flashing firmware, please wait...
+[0;33mWarning:[0m Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.0.2
+Serial port /dev/ttyACM0:
+Connecting...
+[1A[2K[1A[2KConnected to ESP32-S3 on /dev/ttyACM0:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                98:a3:16:e3:02:80
+
+Uploading stub flasher...
+Running stub flasher...
+[1A[2K[1A[2KStub flasher running.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000effff...
+Compressed 19504 bytes to 12970...
+
+[KWriting at 0x00000000 [                              ]   0.0% 0/12970 bytes... 
+[KWriting at 0x00004c30 [==============================] 100.0% 12970/12970 bytes... 
+[1A[2K[1A[2KWrote 19504 bytes (12970 compressed) at 0x00000000 in 0.2 seconds (704.3 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+
+[KWriting at 0x00008000 [                              ]   0.0% 0/146 bytes... 
+[KWriting at 0x00008c00 [==============================] 100.0% 146/146 bytes... 
+[1A[2K[1A[2KWrote 3072 bytes (146 compressed) at 0x00008000 in 0.0 seconds (1028.0 kbit/s).
+Hash of data verified.
+Compressed 913712 bytes to 602277...
+
+[KWriting at 0x00010000 [                              ]   0.0% 0/602277 bytes... 
+[KWriting at 0x0001bf86 [                              ]   2.7% 16384/602277 bytes... 
+[KWriting at 0x00025e26 [>                             ]   5.4% 32768/602277 bytes... 
+[KWriting at 0x0002acb8 [=>                            ]   8.2% 49152/602277 bytes... 
+[KWriting at 0x00032709 [==>                           ]  10.9% 65536/602277 bytes... 
+[KWriting at 0x0004122c [===>                          ]  13.6% 81920/602277 bytes... 
+[KWriting at 0x00046be0 [===>                          ]  16.3% 98304/602277 bytes... 
+[KWriting at 0x0004c3ac [====>                         ]  19.0% 114688/602277 bytes... 
+[KWriting at 0x00051cbf [=====>                        ]  21.8% 131072/602277 bytes... 
+[KWriting at 0x00057517 [======>                       ]  24.5% 147456/602277 bytes... 
+[KWriting at 0x0005cdbe [=======>                      ]  27.2% 163840/602277 bytes... 
+[KWriting at 0x00061f03 [=======>                      ]  29.9% 180224/602277 bytes... 
+[KWriting at 0x00066f05 [========>                     ]  32.6% 196608/602277 bytes... 
+[KWriting at 0x0006beff [=========>                    ]  35.4% 212992/602277 bytes... 
+[KWriting at 0x00071055 [==========>                   ]  38.1% 229376/602277 bytes... 
+[KWriting at 0x000763d5 [===========>                  ]  40.8% 245760/602277 bytes... 
+[KWriting at 0x0007b64b [============>                 ]  43.5% 262144/602277 bytes... 
+[KWriting at 0x000806c2 [============>                 ]  46.2% 278528/602277 bytes... 
+[KWriting at 0x000856f3 [=============>                ]  49.0% 294912/602277 bytes... 
+[KWriting at 0x0008ab37 [==============>               ]  51.7% 311296/602277 bytes... 
+[KWriting at 0x0009058f [===============>              ]  54.4% 327680/602277 bytes... 
+[KWriting at 0x00095978 [================>             ]  57.1% 344064/602277 bytes... 
+[KWriting at 0x0009afa2 [================>             ]  59.8% 360448/602277 bytes... 
+[KWriting at 0x0009fe60 [=================>            ]  62.6% 376832/602277 bytes... 
+[KWriting at 0x000a4de3 [==================>           ]  65.3% 393216/602277 bytes... 
+[KWriting at 0x000a9f0a [===================>          ]  68.0% 409600/602277 bytes... 
+[KWriting at 0x000aefec [====================>         ]  70.7% 425984/602277 bytes... 
+[KWriting at 0x000b4346 [=====================>        ]  73.4% 442368/602277 bytes... 
+[KWriting at 0x000b9736 [=====================>        ]  76.2% 458752/602277 bytes... 
+[KWriting at 0x000bf423 [======================>       ]  78.9% 475136/602277 bytes... 
+[KWriting at 0x000c4b1e [=======================>      ]  81.6% 491520/602277 bytes... 
+[KWriting at 0x000ca97a [========================>     ]  84.3% 507904/602277 bytes... 
+[KWriting at 0x000d4214 [=========================>    ]  87.1% 524288/602277 bytes... 
+[KWriting at 0x000da8d9 [=========================>    ]  89.8% 540672/602277 bytes... 
+[KWriting at 0x000df83c [==========================>   ]  92.5% 557056/602277 bytes... 
+[KWriting at 0x000e5253 [===========================>  ]  95.2% 573440/602277 bytes... 
+[KWriting at 0x000ea95e [============================> ]  97.9% 589824/602277 bytes... 
+[KWriting at 0x000ef130 [==============================] 100.0% 602277/602277 bytes... 
+[1A[2K[1A[2KWrote 913712 bytes (602277 compressed) at 0x00010000 in 5.8 seconds (1268.1 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+
+[SUCCESS] Firmware flashed successfully ✅
+Discarded: ESP-ROM:esp32s3-20210327
+Discarded: Build:Mar 27 2021
+Discarded: rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Discarded: Saved PC:0x40378d5b
+Discarded: SPIWP:0xee
+Discarded: mode:DIO, clock div:1
+Discarded: load:0x3fce3818,len:0x109c
+Discarded: load:0x403c9700,len:0x4
+Discarded: load:0x403c9704,len:0xb50
+Discarded: load:0x403cc700,len:0x2fe4
+Discarded: entry 0x403c98ac
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+No record found for this device
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 14:37:11
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 14:37:11
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 14:37:11
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 14:37:11
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 14:37:11
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 14:37:11
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 14:37:11
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'10', '00', '01'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'10', '00', '01'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'10', '00', '01'}
+✅ All patterns observed in this iteration.
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+Test results logged successfully
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+GPIO cleaned up safely
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+[INFO] Flashing firmware, please wait...
+[ERROR] Flash failed! CalledProcessError:
+/usr/bin/python3: No module named esptool
+
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+GPIO cleaned up safely
+GPIO cleaned up safely
+GPIO cleaned up safely
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+[INFO] Flashing firmware, please wait...
+[0;33mWarning:[0m Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.1.0
+Serial port /dev/ttyACM1:
+Connecting...
+[1A[2K[1A[2KConnected to ESP32-S3 on /dev/ttyACM1:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                98:a3:16:e3:02:80
+
+Uploading stub flasher...
+Running stub flasher...
+[1A[2K[1A[2KStub flasher running.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000effff...
+Compressed 19504 bytes to 12970...
+
+[KWriting at 0x00000000 [                              ]   0.0% 0/12970 bytes... 
+[KWriting at 0x00004c30 [==============================] 100.0% 12970/12970 bytes... 
+[1A[2K[1A[2KWrote 19504 bytes (12970 compressed) at 0x00000000 in 0.2 seconds (710.3 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+
+[KWriting at 0x00008000 [                              ]   0.0% 0/146 bytes... 
+[KWriting at 0x00008c00 [==============================] 100.0% 146/146 bytes... 
+[1A[2K[1A[2KWrote 3072 bytes (146 compressed) at 0x00008000 in 0.0 seconds (1032.6 kbit/s).
+Hash of data verified.
+Compressed 913712 bytes to 602277...
+
+[KWriting at 0x00010000 [                              ]   0.0% 0/602277 bytes... 
+[KWriting at 0x0001bf86 [                              ]   2.7% 16384/602277 bytes... 
+[KWriting at 0x00025e26 [>                             ]   5.4% 32768/602277 bytes... 
+[KWriting at 0x0002acb8 [=>                            ]   8.2% 49152/602277 bytes... 
+[KWriting at 0x00032709 [==>                           ]  10.9% 65536/602277 bytes... 
+[KWriting at 0x0004122c [===>                          ]  13.6% 81920/602277 bytes... 
+[KWriting at 0x00046be0 [===>                          ]  16.3% 98304/602277 bytes... 
+[KWriting at 0x0004c3ac [====>                         ]  19.0% 114688/602277 bytes... 
+[KWriting at 0x00051cbf [=====>                        ]  21.8% 131072/602277 bytes... 
+[KWriting at 0x00057517 [======>                       ]  24.5% 147456/602277 bytes... 
+[KWriting at 0x0005cdbe [=======>                      ]  27.2% 163840/602277 bytes... 
+[KWriting at 0x00061f03 [=======>                      ]  29.9% 180224/602277 bytes... 
+[KWriting at 0x00066f05 [========>                     ]  32.6% 196608/602277 bytes... 
+[KWriting at 0x0006beff [=========>                    ]  35.4% 212992/602277 bytes... 
+[KWriting at 0x00071055 [==========>                   ]  38.1% 229376/602277 bytes... 
+[KWriting at 0x000763d5 [===========>                  ]  40.8% 245760/602277 bytes... 
+[KWriting at 0x0007b64b [============>                 ]  43.5% 262144/602277 bytes... 
+[KWriting at 0x000806c2 [============>                 ]  46.2% 278528/602277 bytes... 
+[KWriting at 0x000856f3 [=============>                ]  49.0% 294912/602277 bytes... 
+[KWriting at 0x0008ab37 [==============>               ]  51.7% 311296/602277 bytes... 
+[KWriting at 0x0009058f [===============>              ]  54.4% 327680/602277 bytes... 
+[KWriting at 0x00095978 [================>             ]  57.1% 344064/602277 bytes... 
+[KWriting at 0x0009afa2 [================>             ]  59.8% 360448/602277 bytes... 
+[KWriting at 0x0009fe60 [=================>            ]  62.6% 376832/602277 bytes... 
+[KWriting at 0x000a4de3 [==================>           ]  65.3% 393216/602277 bytes... 
+[KWriting at 0x000a9f0a [===================>          ]  68.0% 409600/602277 bytes... 
+[KWriting at 0x000aefec [====================>         ]  70.7% 425984/602277 bytes... 
+[KWriting at 0x000b4346 [=====================>        ]  73.4% 442368/602277 bytes... 
+[KWriting at 0x000b9736 [=====================>        ]  76.2% 458752/602277 bytes... 
+[KWriting at 0x000bf423 [======================>       ]  78.9% 475136/602277 bytes... 
+[KWriting at 0x000c4b1e [=======================>      ]  81.6% 491520/602277 bytes... 
+[KWriting at 0x000ca97a [========================>     ]  84.3% 507904/602277 bytes... 
+[KWriting at 0x000d4214 [=========================>    ]  87.1% 524288/602277 bytes... 
+[KWriting at 0x000da8d9 [=========================>    ]  89.8% 540672/602277 bytes... 
+[KWriting at 0x000df83c [==========================>   ]  92.5% 557056/602277 bytes... 
+[KWriting at 0x000e5253 [===========================>  ]  95.2% 573440/602277 bytes... 
+[KWriting at 0x000ea95e [============================> ]  97.9% 589824/602277 bytes... 
+[KWriting at 0x000ef130 [==============================] 100.0% 602277/602277 bytes... 
+[1A[2K[1A[2KWrote 913712 bytes (602277 compressed) at 0x00010000 in 5.8 seconds (1270.9 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+
+[SUCCESS] Firmware flashed successfully ✅
+Discarded: ESP-ROM:esp32s3-20210327
+Discarded: Build:Mar 27 2021
+Discarded: rst:0x15 (USB_UART_CHIP_RESET),boot:0x29 (SPI_FAST_FLASH_BOOT)
+Discarded: Saved PC:0x40378cfd
+Discarded: SPIWP:0xee
+Discarded: mode:DIO, clock div:1
+Discarded: load:0x3fce3818,len:0x109c
+Discarded: load:0x403c9700,len:0x4
+Discarded: load:0x403c9704,len:0xb50
+Discarded: load:0x403cc700,len:0x2fe4
+Discarded: entry 0x403c98ac
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+[INFO] Flashing firmware, please wait...
+[0;33mWarning:[0m Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.1.0
+Serial port /dev/ttyACM1:
+Connecting...
+[1A[2K[1A[2KConnected to ESP32-S3 on /dev/ttyACM1:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                98:a3:16:e3:02:80
+
+Uploading stub flasher...
+Running stub flasher...
+[1A[2K[1A[2KStub flasher running.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000effff...
+Compressed 19504 bytes to 12970...
+
+[KWriting at 0x00000000 [                              ]   0.0% 0/12970 bytes... 
+[KWriting at 0x00004c30 [==============================] 100.0% 12970/12970 bytes... 
+[1A[2K[1A[2KWrote 19504 bytes (12970 compressed) at 0x00000000 in 0.2 seconds (690.8 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+
+[KWriting at 0x00008000 [                              ]   0.0% 0/146 bytes... 
+[KWriting at 0x00008c00 [==============================] 100.0% 146/146 bytes... 
+[1A[2K[1A[2KWrote 3072 bytes (146 compressed) at 0x00008000 in 0.0 seconds (1090.5 kbit/s).
+Hash of data verified.
+Compressed 913712 bytes to 602277...
+
+[KWriting at 0x00010000 [                              ]   0.0% 0/602277 bytes... 
+[KWriting at 0x0001bf86 [                              ]   2.7% 16384/602277 bytes... 
+[KWriting at 0x00025e26 [>                             ]   5.4% 32768/602277 bytes... 
+[KWriting at 0x0002acb8 [=>                            ]   8.2% 49152/602277 bytes... 
+[KWriting at 0x00032709 [==>                           ]  10.9% 65536/602277 bytes... 
+[KWriting at 0x0004122c [===>                          ]  13.6% 81920/602277 bytes... 
+[KWriting at 0x00046be0 [===>                          ]  16.3% 98304/602277 bytes... 
+[KWriting at 0x0004c3ac [====>                         ]  19.0% 114688/602277 bytes... 
+[KWriting at 0x00051cbf [=====>                        ]  21.8% 131072/602277 bytes... 
+[KWriting at 0x00057517 [======>                       ]  24.5% 147456/602277 bytes... 
+[KWriting at 0x0005cdbe [=======>                      ]  27.2% 163840/602277 bytes... 
+[KWriting at 0x00061f03 [=======>                      ]  29.9% 180224/602277 bytes... 
+[KWriting at 0x00066f05 [========>                     ]  32.6% 196608/602277 bytes... 
+[KWriting at 0x0006beff [=========>                    ]  35.4% 212992/602277 bytes... 
+[KWriting at 0x00071055 [==========>                   ]  38.1% 229376/602277 bytes... 
+[KWriting at 0x000763d5 [===========>                  ]  40.8% 245760/602277 bytes... 
+[KWriting at 0x0007b64b [============>                 ]  43.5% 262144/602277 bytes... 
+[KWriting at 0x000806c2 [============>                 ]  46.2% 278528/602277 bytes... 
+[KWriting at 0x000856f3 [=============>                ]  49.0% 294912/602277 bytes... 
+[KWriting at 0x0008ab37 [==============>               ]  51.7% 311296/602277 bytes... 
+[KWriting at 0x0009058f [===============>              ]  54.4% 327680/602277 bytes... 
+[KWriting at 0x00095978 [================>             ]  57.1% 344064/602277 bytes... 
+[KWriting at 0x0009afa2 [================>             ]  59.8% 360448/602277 bytes... 
+[KWriting at 0x0009fe60 [=================>            ]  62.6% 376832/602277 bytes... 
+[KWriting at 0x000a4de3 [==================>           ]  65.3% 393216/602277 bytes... 
+[KWriting at 0x000a9f0a [===================>          ]  68.0% 409600/602277 bytes... 
+[KWriting at 0x000aefec [====================>         ]  70.7% 425984/602277 bytes... 
+[KWriting at 0x000b4346 [=====================>        ]  73.4% 442368/602277 bytes... 
+[KWriting at 0x000b9736 [=====================>        ]  76.2% 458752/602277 bytes... 
+[KWriting at 0x000bf423 [======================>       ]  78.9% 475136/602277 bytes... 
+[KWriting at 0x000c4b1e [=======================>      ]  81.6% 491520/602277 bytes... 
+[KWriting at 0x000ca97a [========================>     ]  84.3% 507904/602277 bytes... 
+[KWriting at 0x000d4214 [=========================>    ]  87.1% 524288/602277 bytes... 
+[KWriting at 0x000da8d9 [=========================>    ]  89.8% 540672/602277 bytes... 
+[KWriting at 0x000df83c [==========================>   ]  92.5% 557056/602277 bytes... 
+[KWriting at 0x000e5253 [===========================>  ]  95.2% 573440/602277 bytes... 
+[KWriting at 0x000ea95e [============================> ]  97.9% 589824/602277 bytes... 
+[KWriting at 0x000ef130 [==============================] 100.0% 602277/602277 bytes... 
+[1A[2K[1A[2KWrote 913712 bytes (602277 compressed) at 0x00010000 in 5.8 seconds (1264.5 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+
+[SUCCESS] Firmware flashed successfully ✅
+Discarded: ESP-ROM:esp32s3-20210327
+Discarded: Build:Mar 27 2021
+Discarded: rst:0x15 (USB_UART_CHIP_RESET),boot:0x29 (SPI_FAST_FLASH_BOOT)
+Discarded: Saved PC:0x40378cfd
+Discarded: SPIWP:0xee
+Discarded: mode:DIO, clock div:1
+Discarded: load:0x3fce3818,len:0x109c
+Discarded: load:0x403c9700,len:0x4
+Discarded: load:0x403c9704,len:0xb50
+Discarded: load:0x403cc700,len:0x2fe4
+Discarded: entry 0x403c98ac
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 15:58:50
+[INFO] Flashing firmware, please wait...
+Warning: Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.1.0
+Serial port /dev/ttyACM1:
+Connecting...
+Connected to ESP32-S3 on /dev/ttyACM1:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                98:a3:16:e3:02:80
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000effff...
+Compressed 19504 bytes to 12970...
+
+Writing at 0x00000000 [                              ]   0.0% 0/12970 bytes... 
+
+Writing at 0x00004c30 [==============================] 100.0% 12970/12970 bytes... 
+Wrote 19504 bytes (12970 compressed) at 0x00000000 in 0.2 seconds (712.2 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+
+Writing at 0x00008000 [                              ]   0.0% 0/146 bytes... 
+
+Writing at 0x00008c00 [==============================] 100.0% 146/146 bytes... 
+Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.0 seconds (985.5 kbit/s).
+Hash of data verified.
+Compressed 913712 bytes to 602277...
+
+Writing at 0x00010000 [                              ]   0.0% 0/602277 bytes... 
+
+Writing at 0x0001bf86 [                              ]   2.7% 16384/602277 bytes... 
+
+Writing at 0x00025e26 [>                             ]   5.4% 32768/602277 bytes... 
+
+Writing at 0x0002acb8 [=>                            ]   8.2% 49152/602277 bytes... 
+
+Writing at 0x00032709 [==>                           ]  10.9% 65536/602277 bytes... 
+
+Writing at 0x0004122c [===>                          ]  13.6% 81920/602277 bytes... 
+
+Writing at 0x00046be0 [===>                          ]  16.3% 98304/602277 bytes... 
+
+Writing at 0x0004c3ac [====>                         ]  19.0% 114688/602277 bytes... 
+
+Writing at 0x00051cbf [=====>                        ]  21.8% 131072/602277 bytes... 
+
+Writing at 0x00057517 [======>                       ]  24.5% 147456/602277 bytes... 
+
+Writing at 0x0005cdbe [=======>                      ]  27.2% 163840/602277 bytes... 
+
+Writing at 0x00061f03 [=======>                      ]  29.9% 180224/602277 bytes... 
+
+Writing at 0x00066f05 [========>                     ]  32.6% 196608/602277 bytes... 
+
+Writing at 0x0006beff [=========>                    ]  35.4% 212992/602277 bytes... 
+
+Writing at 0x00071055 [==========>                   ]  38.1% 229376/602277 bytes... 
+
+Writing at 0x000763d5 [===========>                  ]  40.8% 245760/602277 bytes... 
+
+Writing at 0x0007b64b [============>                 ]  43.5% 262144/602277 bytes... 
+
+Writing at 0x000806c2 [============>                 ]  46.2% 278528/602277 bytes... 
+
+Writing at 0x000856f3 [=============>                ]  49.0% 294912/602277 bytes... 
+
+Writing at 0x0008ab37 [==============>               ]  51.7% 311296/602277 bytes... 
+
+Writing at 0x0009058f [===============>              ]  54.4% 327680/602277 bytes... 
+
+Writing at 0x00095978 [================>             ]  57.1% 344064/602277 bytes... 
+
+Writing at 0x0009afa2 [================>             ]  59.8% 360448/602277 bytes... 
+
+Writing at 0x0009fe60 [=================>            ]  62.6% 376832/602277 bytes... 
+
+Writing at 0x000a4de3 [==================>           ]  65.3% 393216/602277 bytes... 
+
+Writing at 0x000a9f0a [===================>          ]  68.0% 409600/602277 bytes... 
+
+Writing at 0x000aefec [====================>         ]  70.7% 425984/602277 bytes... 
+
+Writing at 0x000b4346 [=====================>        ]  73.4% 442368/602277 bytes... 
+
+Writing at 0x000b9736 [=====================>        ]  76.2% 458752/602277 bytes... 
+
+Writing at 0x000bf423 [======================>       ]  78.9% 475136/602277 bytes... 
+
+Writing at 0x000c4b1e [=======================>      ]  81.6% 491520/602277 bytes... 
+
+Writing at 0x000ca97a [========================>     ]  84.3% 507904/602277 bytes... 
+
+Writing at 0x000d4214 [=========================>    ]  87.1% 524288/602277 bytes... 
+
+Writing at 0x000da8d9 [=========================>    ]  89.8% 540672/602277 bytes... 
+
+Writing at 0x000df83c [==========================>   ]  92.5% 557056/602277 bytes... 
+
+Writing at 0x000e5253 [===========================>  ]  95.2% 573440/602277 bytes... 
+
+Writing at 0x000ea95e [============================> ]  97.9% 589824/602277 bytes... 
+
+Writing at 0x000ef130 [==============================] 100.0% 602277/602277 bytes... 
+Wrote 913712 bytes (602277 compressed) at 0x00010000 in 5.7 seconds (1278.8 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+
+[SUCCESS] Firmware flashed successfully ✅
+Discarded: ESP-ROM:esp32s3-20210327
+Discarded: Build:Mar 27 2021
+Discarded: rst:0x15 (USB_UART_CHIP_RESET),boot:0x29 (SPI_FAST_FLASH_BOOT)
+Discarded: Saved PC:0x40378d03
+Discarded: SPIWP:0xee
+Discarded: mode:DIO, clock div:1
+Discarded: load:0x3fce3818,len:0x109c
+Discarded: load:0x403c9700,len:0x4
+Discarded: load:0x403c9704,len:0xb50
+Discarded: load:0x403cc700,len:0x2fe4
+Discarded: entry 0x403c98ac
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'01', '00'}
+Relay states: 00 | Seen so far: {'01', '00'}
+Relay states: 10 | Seen so far: {'10', '01', '00'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'01', '00'}
+Relay states: 00 | Seen so far: {'01', '00'}
+Relay states: 10 | Seen so far: {'10', '01', '00'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'01', '00'}
+Relay states: 00 | Seen so far: {'01', '00'}
+Relay states: 10 | Seen so far: {'10', '01', '00'}
+✅ All patterns observed in this iteration.
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+Test results logged successfully
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:36:47
+GPIO cleaned up safely
+GPIO cleaned up safely
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:36:47
+[INFO] Flashing firmware, please wait...
+Warning: Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.1.0
+Serial port /dev/ttyACM0:
+Connecting...
+Connected to ESP32-S3 on /dev/ttyACM0:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                98:a3:16:e3:02:80
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000effff...
+Compressed 19504 bytes to 12970...
+
+Writing at 0x00000000 [                              ]   0.0% 0/12970 bytes... 
+
+Writing at 0x00004c30 [==============================] 100.0% 12970/12970 bytes... 
+Wrote 19504 bytes (12970 compressed) at 0x00000000 in 0.2 seconds (701.5 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+
+Writing at 0x00008000 [                              ]   0.0% 0/146 bytes... 
+
+Writing at 0x00008c00 [==============================] 100.0% 146/146 bytes... 
+Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.0 seconds (1040.6 kbit/s).
+Hash of data verified.
+Compressed 913712 bytes to 602277...
+
+Writing at 0x00010000 [                              ]   0.0% 0/602277 bytes... 
+
+Writing at 0x0001bf86 [                              ]   2.7% 16384/602277 bytes... 
+
+Writing at 0x00025e26 [>                             ]   5.4% 32768/602277 bytes... 
+
+Writing at 0x0002acb8 [=>                            ]   8.2% 49152/602277 bytes... 
+
+Writing at 0x00032709 [==>                           ]  10.9% 65536/602277 bytes... 
+
+Writing at 0x0004122c [===>                          ]  13.6% 81920/602277 bytes... 
+
+Writing at 0x00046be0 [===>                          ]  16.3% 98304/602277 bytes... 
+
+Writing at 0x0004c3ac [====>                         ]  19.0% 114688/602277 bytes... 
+
+Writing at 0x00051cbf [=====>                        ]  21.8% 131072/602277 bytes... 
+
+Writing at 0x00057517 [======>                       ]  24.5% 147456/602277 bytes... 
+
+Writing at 0x0005cdbe [=======>                      ]  27.2% 163840/602277 bytes... 
+
+Writing at 0x00061f03 [=======>                      ]  29.9% 180224/602277 bytes... 
+
+Writing at 0x00066f05 [========>                     ]  32.6% 196608/602277 bytes... 
+
+Writing at 0x0006beff [=========>                    ]  35.4% 212992/602277 bytes... 
+
+Writing at 0x00071055 [==========>                   ]  38.1% 229376/602277 bytes... 
+
+Writing at 0x000763d5 [===========>                  ]  40.8% 245760/602277 bytes... 
+
+Writing at 0x0007b64b [============>                 ]  43.5% 262144/602277 bytes... 
+
+Writing at 0x000806c2 [============>                 ]  46.2% 278528/602277 bytes... 
+
+Writing at 0x000856f3 [=============>                ]  49.0% 294912/602277 bytes... 
+
+Writing at 0x0008ab37 [==============>               ]  51.7% 311296/602277 bytes... 
+
+Writing at 0x0009058f [===============>              ]  54.4% 327680/602277 bytes... 
+
+Writing at 0x00095978 [================>             ]  57.1% 344064/602277 bytes... 
+
+Writing at 0x0009afa2 [================>             ]  59.8% 360448/602277 bytes... 
+
+Writing at 0x0009fe60 [=================>            ]  62.6% 376832/602277 bytes... 
+
+Writing at 0x000a4de3 [==================>           ]  65.3% 393216/602277 bytes... 
+
+Writing at 0x000a9f0a [===================>          ]  68.0% 409600/602277 bytes... 
+
+Writing at 0x000aefec [====================>         ]  70.7% 425984/602277 bytes... 
+
+Writing at 0x000b4346 [=====================>        ]  73.4% 442368/602277 bytes... 
+
+Writing at 0x000b9736 [=====================>        ]  76.2% 458752/602277 bytes... 
+
+Writing at 0x000bf423 [======================>       ]  78.9% 475136/602277 bytes... 
+
+Writing at 0x000c4b1e [=======================>      ]  81.6% 491520/602277 bytes... 
+
+Writing at 0x000ca97a [========================>     ]  84.3% 507904/602277 bytes... 
+
+Writing at 0x000d4214 [=========================>    ]  87.1% 524288/602277 bytes... 
+
+Writing at 0x000da8d9 [=========================>    ]  89.8% 540672/602277 bytes... 
+
+Writing at 0x000df83c [==========================>   ]  92.5% 557056/602277 bytes... 
+
+Writing at 0x000e5253 [===========================>  ]  95.2% 573440/602277 bytes... 
+
+Writing at 0x000ea95e [============================> ]  97.9% 589824/602277 bytes... 
+
+Writing at 0x000ef130 [==============================] 100.0% 602277/602277 bytes... 
+Wrote 913712 bytes (602277 compressed) at 0x00010000 in 5.8 seconds (1269.6 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+
+[SUCCESS] Firmware flashed successfully ✅
+Discarded: ESP-ROM:esp32s3-20210327
+Discarded: Build:Mar 27 2021
+Discarded: rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Discarded: Saved PC:0x40378d5d
+Discarded: SPIWP:0xee
+Discarded: mode:DIO, clock div:1
+Discarded: load:0x3fce3818,len:0x109c
+Discarded: load:0x403c9700,len:0x4
+Discarded: load:0x403c9704,len:0xb50
+Discarded: load:0x403cc700,len:0x2fe4
+Discarded: entry 0x403c98ac
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+Test results logged successfully
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+GPIO cleaned up safely
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:39:26
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+Test results logged successfully
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+db along with c and conn is established
+Serial connection established on /dev/ttyACM0
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:42:32
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:42:32
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:42:32
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:42:32
+[INFO] Flashing firmware, please wait...
+Warning: Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.1.0
+Serial port /dev/ttyACM1:
+Connecting...
+Connected to ESP32-S3 on /dev/ttyACM1:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                98:a3:16:e3:02:80
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000effff...
+Compressed 19504 bytes to 12970...
+
+Writing at 0x00000000 [                              ]   0.0% 0/12970 bytes... 
+
+Writing at 0x00004c30 [==============================] 100.0% 12970/12970 bytes... 
+Wrote 19504 bytes (12970 compressed) at 0x00000000 in 0.2 seconds (705.7 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+
+Writing at 0x00008000 [                              ]   0.0% 0/146 bytes... 
+
+Writing at 0x00008c00 [==============================] 100.0% 146/146 bytes... 
+Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.0 seconds (1034.5 kbit/s).
+Hash of data verified.
+Compressed 913712 bytes to 602277...
+
+Writing at 0x00010000 [                              ]   0.0% 0/602277 bytes... 
+
+Writing at 0x0001bf86 [                              ]   2.7% 16384/602277 bytes... 
+
+Writing at 0x00025e26 [>                             ]   5.4% 32768/602277 bytes... 
+
+Writing at 0x0002acb8 [=>                            ]   8.2% 49152/602277 bytes... 
+
+Writing at 0x00032709 [==>                           ]  10.9% 65536/602277 bytes... 
+
+Writing at 0x0004122c [===>                          ]  13.6% 81920/602277 bytes... 
+
+Writing at 0x00046be0 [===>                          ]  16.3% 98304/602277 bytes... 
+
+Writing at 0x0004c3ac [====>                         ]  19.0% 114688/602277 bytes... 
+
+Writing at 0x00051cbf [=====>                        ]  21.8% 131072/602277 bytes... 
+
+Writing at 0x00057517 [======>                       ]  24.5% 147456/602277 bytes... 
+
+Writing at 0x0005cdbe [=======>                      ]  27.2% 163840/602277 bytes... 
+
+Writing at 0x00061f03 [=======>                      ]  29.9% 180224/602277 bytes... 
+
+Writing at 0x00066f05 [========>                     ]  32.6% 196608/602277 bytes... 
+
+Writing at 0x0006beff [=========>                    ]  35.4% 212992/602277 bytes... 
+
+Writing at 0x00071055 [==========>                   ]  38.1% 229376/602277 bytes... 
+
+Writing at 0x000763d5 [===========>                  ]  40.8% 245760/602277 bytes... 
+
+Writing at 0x0007b64b [============>                 ]  43.5% 262144/602277 bytes... 
+
+Writing at 0x000806c2 [============>                 ]  46.2% 278528/602277 bytes... 
+
+Writing at 0x000856f3 [=============>                ]  49.0% 294912/602277 bytes... 
+
+Writing at 0x0008ab37 [==============>               ]  51.7% 311296/602277 bytes... 
+
+Writing at 0x0009058f [===============>              ]  54.4% 327680/602277 bytes... 
+
+Writing at 0x00095978 [================>             ]  57.1% 344064/602277 bytes... 
+
+Writing at 0x0009afa2 [================>             ]  59.8% 360448/602277 bytes... 
+
+Writing at 0x0009fe60 [=================>            ]  62.6% 376832/602277 bytes... 
+
+Writing at 0x000a4de3 [==================>           ]  65.3% 393216/602277 bytes... 
+
+Writing at 0x000a9f0a [===================>          ]  68.0% 409600/602277 bytes... 
+
+Writing at 0x000aefec [====================>         ]  70.7% 425984/602277 bytes... 
+
+Writing at 0x000b4346 [=====================>        ]  73.4% 442368/602277 bytes... 
+
+Writing at 0x000b9736 [=====================>        ]  76.2% 458752/602277 bytes... 
+
+Writing at 0x000bf423 [======================>       ]  78.9% 475136/602277 bytes... 
+
+Writing at 0x000c4b1e [=======================>      ]  81.6% 491520/602277 bytes... 
+
+Writing at 0x000ca97a [========================>     ]  84.3% 507904/602277 bytes... 
+
+Writing at 0x000d4214 [=========================>    ]  87.1% 524288/602277 bytes... 
+
+Writing at 0x000da8d9 [=========================>    ]  89.8% 540672/602277 bytes... 
+
+Writing at 0x000df83c [==========================>   ]  92.5% 557056/602277 bytes... 
+
+Writing at 0x000e5253 [===========================>  ]  95.2% 573440/602277 bytes... 
+
+Writing at 0x000ea95e [============================> ]  97.9% 589824/602277 bytes... 
+
+Writing at 0x000ef130 [==============================] 100.0% 602277/602277 bytes... 
+Wrote 913712 bytes (602277 compressed) at 0x00010000 in 5.8 seconds (1267.9 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+
+[SUCCESS] Firmware flashed successfully ✅
+Discarded: ESP-ROM:esp32s3-20210327
+Discarded: Build:Mar 27 2021
+Discarded: rst:0x15 (USB_UART_CHIP_RESET),boot:0x29 (SPI_FAST_FLASH_BOOT)
+Discarded: Saved PC:0x40378d5b
+Discarded: SPIWP:0xee
+Discarded: mode:DIO, clock div:1
+Discarded: load:0x3fce3818,len:0x109c
+Discarded: load:0x403c9700,len:0x4
+Discarded: load:0x403c9704,len:0xb50
+Discarded: load:0x403cc700,len:0x2fe4
+Discarded: entry 0x403c98ac
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 2] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 3] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 4] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 5] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 6] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 7] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:H
+[I2C Attempt 8] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 9] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 10] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 11] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 12] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 13] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 14] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 15] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 16] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_
+[I2C Attempt 17] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 18] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 2] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 3] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 4] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 5] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 6] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 7] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:
+[I2C Attempt 8] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 9] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 10] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 11] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 12] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 13] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 14] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 15] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 16] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_
+[I2C Attempt 17] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 18] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 2] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 3] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 4] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 5] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 6] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 7] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:
+[I2C Attempt 8] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 9] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 10] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 11] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 12] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 13] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 14] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 15] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 16] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_
+[I2C Attempt 17] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 18] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 2] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 3] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 4] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 5] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 6] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 7] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:
+[I2C Attempt 8] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 9] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 10] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 11] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 12] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 13] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 14] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 15] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: 
+[I2C Attempt 16] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_
+[I2C Attempt 17] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+[I2C Attempt 18] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+UART0 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: UART0_OK:%^&*()_-+=';:><.,?
+UART1 REQUEST: %^&*()_-+=';:><.,?    RESPONSE: 
+[I2C Attempt 1] EXPECTED: I2C_OK:%^&*()_-+=';:><.,?   RESPONSE: I2C_OK:Hello_From_ESP32-S3
+spi port is opened
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 1: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 2: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 3: SPI reply mismatch
+ser command sent
+tx sent
+ESP32 says: 
+[FAIL] Iteration 4: SPI reply mismatch
+[FINAL RESULT] FAIL ❌
+Test results logged successfully
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:46:10
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:46:10
+[INFO] Flashing firmware, please wait...
+Warning: Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.1.0
+Serial port /dev/ttyACM1:
+Connecting...
+Connected to ESP32-S3 on /dev/ttyACM1:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                98:a3:16:e3:02:80
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x000effff...
+Compressed 19504 bytes to 12970...
+
+Writing at 0x00000000 [                              ]   0.0% 0/12970 bytes... 
+
+Writing at 0x00004c30 [==============================] 100.0% 12970/12970 bytes... 
+Wrote 19504 bytes (12970 compressed) at 0x00000000 in 0.2 seconds (708.0 kbit/s).
+Hash of data verified.
+Compressed 3072 bytes to 146...
+
+Writing at 0x00008000 [                              ]   0.0% 0/146 bytes... 
+
+Writing at 0x00008c00 [==============================] 100.0% 146/146 bytes... 
+Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.0 seconds (1060.0 kbit/s).
+Hash of data verified.
+Compressed 913712 bytes to 602277...
+
+Writing at 0x00010000 [                              ]   0.0% 0/602277 bytes... 
+
+Writing at 0x0001bf86 [                              ]   2.7% 16384/602277 bytes... 
+
+Writing at 0x00025e26 [>                             ]   5.4% 32768/602277 bytes... 
+
+Writing at 0x0002acb8 [=>                            ]   8.2% 49152/602277 bytes... 
+
+Writing at 0x00032709 [==>                           ]  10.9% 65536/602277 bytes... 
+
+Writing at 0x0004122c [===>                          ]  13.6% 81920/602277 bytes... 
+
+Writing at 0x00046be0 [===>                          ]  16.3% 98304/602277 bytes... 
+
+Writing at 0x0004c3ac [====>                         ]  19.0% 114688/602277 bytes... 
+
+Writing at 0x00051cbf [=====>                        ]  21.8% 131072/602277 bytes... 
+
+Writing at 0x00057517 [======>                       ]  24.5% 147456/602277 bytes... 
+
+Writing at 0x0005cdbe [=======>                      ]  27.2% 163840/602277 bytes... 
+
+Writing at 0x00061f03 [=======>                      ]  29.9% 180224/602277 bytes... 
+
+Writing at 0x00066f05 [========>                     ]  32.6% 196608/602277 bytes... 
+
+Writing at 0x0006beff [=========>                    ]  35.4% 212992/602277 bytes... 
+
+Writing at 0x00071055 [==========>                   ]  38.1% 229376/602277 bytes... 
+
+Writing at 0x000763d5 [===========>                  ]  40.8% 245760/602277 bytes... 
+
+Writing at 0x0007b64b [============>                 ]  43.5% 262144/602277 bytes... 
+
+Writing at 0x000806c2 [============>                 ]  46.2% 278528/602277 bytes... 
+
+Writing at 0x000856f3 [=============>                ]  49.0% 294912/602277 bytes... 
+
+Writing at 0x0008ab37 [==============>               ]  51.7% 311296/602277 bytes... 
+
+Writing at 0x0009058f [===============>              ]  54.4% 327680/602277 bytes... 
+
+Writing at 0x00095978 [================>             ]  57.1% 344064/602277 bytes... 
+
+Writing at 0x0009afa2 [================>             ]  59.8% 360448/602277 bytes... 
+
+Writing at 0x0009fe60 [=================>            ]  62.6% 376832/602277 bytes... 
+
+Writing at 0x000a4de3 [==================>           ]  65.3% 393216/602277 bytes... 
+
+Writing at 0x000a9f0a [===================>          ]  68.0% 409600/602277 bytes... 
+
+Writing at 0x000aefec [====================>         ]  70.7% 425984/602277 bytes... 
+
+Writing at 0x000b4346 [=====================>        ]  73.4% 442368/602277 bytes... 
+
+Writing at 0x000b9736 [=====================>        ]  76.2% 458752/602277 bytes... 
+
+Writing at 0x000bf423 [======================>       ]  78.9% 475136/602277 bytes... 
+
+Writing at 0x000c4b1e [=======================>      ]  81.6% 491520/602277 bytes... 
+
+Writing at 0x000ca97a [========================>     ]  84.3% 507904/602277 bytes... 
+
+Writing at 0x000d4214 [=========================>    ]  87.1% 524288/602277 bytes... 
+
+Writing at 0x000da8d9 [=========================>    ]  89.8% 540672/602277 bytes... 
+
+Writing at 0x000df83c [==========================>   ]  92.5% 557056/602277 bytes... 
+
+Writing at 0x000e5253 [===========================>  ]  95.2% 573440/602277 bytes... 
+
+Writing at 0x000ea95e [============================> ]  97.9% 589824/602277 bytes... 
+
+Writing at 0x000ef130 [==============================] 100.0% 602277/602277 bytes... 
+Wrote 913712 bytes (602277 compressed) at 0x00010000 in 5.8 seconds (1266.6 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+
+[SUCCESS] Firmware flashed successfully ✅
+Discarded: ESP-ROM:esp32s3-20210327
+Discarded: Build:Mar 27 2021
+Discarded: rst:0x15 (USB_UART_CHIP_RESET),boot:0x29 (SPI_FAST_FLASH_BOOT)
+Discarded: Saved PC:0x40378d5d
+Discarded: SPIWP:0xee
+Discarded: mode:DIO, clock div:1
+Discarded: load:0x3fce3818,len:0x109c
+Discarded: load:0x403c9700,len:0x4
+Discarded: load:0x403c9704,len:0xb50
+Discarded: load:0x403cc700,len:0x2fe4
+Discarded: entry 0x403c98ac
+
+--- GPIO Test on ESP32 ([4, 17, 27, 22, 5, 6, 26, 16] Pins) ---
+Pin=4, Index=0, BitResponse=1, FullResponse=10000000
+[PASS] GPIO 4 of index 0
+Pin=17, Index=1, BitResponse=1, FullResponse=01000000
+[PASS] GPIO 17 of index 1
+Pin=27, Index=2, BitResponse=1, FullResponse=00100000
+[PASS] GPIO 27 of index 2
+Pin=22, Index=3, BitResponse=1, FullResponse=00010000
+[PASS] GPIO 22 of index 3
+Pin=5, Index=4, BitResponse=1, FullResponse=00001000
+[PASS] GPIO 5 of index 4
+Pin=6, Index=5, BitResponse=1, FullResponse=00000100
+[PASS] GPIO 6 of index 5
+Pin=26, Index=6, BitResponse=1, FullResponse=00000010
+[PASS] GPIO 26 of index 6
+Pin=16, Index=7, BitResponse=1, FullResponse=00000001
+[PASS] GPIO 16 of index 7
+
+--- Iteration 1 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 2 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+
+--- Iteration 3 ---
+Relay states: 00 | Seen so far: {'00'}
+Relay states: 01 | Seen so far: {'00', '01'}
+Relay states: 00 | Seen so far: {'00', '01'}
+Relay states: 10 | Seen so far: {'00', '01', '10'}
+✅ All patterns observed in this iteration.
+Test results logged successfully
+db along with c and conn is established
+Serial connection established on /dev/ttyACM1
+mac addr obtained
+Last Test : FAIL  Tested At : 2025-09-29 17:47:32
+GPIO cleaned up safely
+GPIO cleaned up safely

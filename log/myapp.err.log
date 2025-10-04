@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/home/maestro/pytest/pyqt.py", line 500, in <module>
+    sys.exit(app.exec())
+             ^^^^^^^^^^
+KeyboardInterrupt
+.............................................................................
+qt.xkb.compose: failed to create compose table
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+qt.qpa.plugin: Could not find the Qt platform plugin "wayland" in ""
+qt.qpa.plugin: Could not find the Qt platform plugin "wayland" in ""
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+The X11 connection broke (error 1). Did the X11 server die?
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+The X11 connection broke (error 1). Did the X11 server die?
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-maestro'
